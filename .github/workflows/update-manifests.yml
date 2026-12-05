@@ -1,0 +1,30 @@
+name: Atualizar manifestos públicos
+on:
+  release:
+    types: [published, edited]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: public-update-manifests
+  cancel-in-progress: false
+jobs:
+  manifests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Consultar instaladores publicados
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: gh api --paginate --slurp "repos/$GH_REPO/releases?per_page=100" > /tmp/dg-releases.json
+      - name: Gerar manifestos com validação de origem e integridade
+        run: python3 scripts/update-manifests.py /tmp/dg-releases.json
+      - name: Salvar versões quando houver alteração
+        run: |
+          git add updates/windows.json updates/android.json
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Atualiza versões públicas dos aplicativos"
+          git push origin HEAD:main
