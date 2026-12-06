@@ -1,15 +1,15 @@
 [
   {
-    "tag_name": "android-4.24.37",
+    "tag_name": "android-4.24.39",
     "draft": false,
     "prerelease": false,
-    "body": "Emita recibos avulsos em Recibos > Novo recibo avulso. O pagamento também registra uma entrada no Financeiro.\r\n\r\n- Opção de envio do recibo por e-mail.\r\n- Proteção no servidor contra duplicação da entrada ao repetir uma tentativa do mesmo recibo.\r\n- Requer backend 1.8.9, já publicado. O envio por e-mail depende da configuração do serviço no servidor.\r\n\r\nAPK: DG-Gestao-Android-4.24.37.apk\r\nSHA-256: ee7d4e65c14319785e79b064c79a95d369e9a4632a894aa587b7c3fb6ab7446b",
+    "body": "- E-mail opcional no recibo avulso, com envio desmarcado por padrão.\r\n- Sem e-mail, o PDF é gerado e a entrada continua registrada no Caixa.\r\n- O endereço só é exigido ao selecionar o envio por e-mail.\r\n- Mensagens distinguem o registro no Caixa do envio por e-mail.\r\n- Consulta de atualizações pelo manifesto público para reduzir a dependência do limite por IP do GitHub.\r\n\r\nAPK assinado com o mesmo certificado da versão anterior, com assinatura verificada. versionCode 608.\r\nCompatível com backend 1.8.9 e Windows 1.15.61. Não requer nova implantação do backend.\r\nSHA-256: 23b310699f20db5de7f5f624302e4dad758541fab5660d578da1deb59377af03",
     "assets": [
       {
-        "name": "DG-Gestao-Android-4.24.37.apk",
-        "size": 18554639,
-        "digest": "sha256:ee7d4e65c14319785e79b064c79a95d369e9a4632a894aa587b7c3fb6ab7446b",
-        "browser_download_url": "https://github.com/gabrielpedrocantor123-art/DG-Gestao-Updates/releases/download/android-4.24.37/DG-Gestao-Android-4.24.37.apk"
+        "name": "DG-Gestao-Android-4.24.39.apk",
+        "size": 18558735,
+        "digest": "sha256:23b310699f20db5de7f5f624302e4dad758541fab5660d578da1deb59377af03",
+        "browser_download_url": "https://github.com/gabrielpedrocantor123-art/DG-Gestao-Updates/releases/download/android-4.24.39/DG-Gestao-Android-4.24.39.apk"
       }
     ]
   }
