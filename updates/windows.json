@@ -1,15 +1,15 @@
 [
   {
-    "tag_name": "windows-1.15.59",
+    "tag_name": "windows-1.15.61",
     "draft": false,
     "prerelease": false,
-    "body": "Emita recibos avulsos em Recibos > Novo recibo avulso. O pagamento também registra uma entrada no Financeiro.\r\n\r\n- Opção de envio do recibo por e-mail.\r\n- Proteção no servidor contra duplicação da entrada ao repetir uma tentativa do mesmo recibo.\r\n- Requer backend 1.8.9, já publicado. O envio por e-mail depende da configuração do serviço no servidor.\r\n\r\nInstalador: DG-Gestao-Windows-1.15.59.exe\r\nSHA-256: 0384e0689eaa74a0ae4c02b93d3fab5729f1fafb4065471fc19b8f0266a0b597",
+    "body": "Correções de estabilidade e recibos:\r\n\r\n- Troca dos seis temas sem redesenho síncrono durante a seleção.\r\n- Recargas lentas agrupadas: uma em execução e somente a solicitação mais recente pendente.\r\n- Telas carregadas sob demanda, preservando seu estado ao navegar.\r\n- E-mail opcional no recibo avulso; envio desmarcado por padrão. A emissão continua registrando a entrada no Caixa.\r\n- Consulta de atualizações pelo manifesto público, reduzindo a dependência do limite por IP do GitHub.\r\n\r\nBackend compatível: 1.8.9. Não requer nova implantação.\r\nInstalador gerado pelo GitHub Actions e verificado por SHA-256. Sem assinatura Authenticode de editor.",
     "assets": [
       {
-        "name": "DG-Gestao-Windows-1.15.59.exe",
-        "size": 67098707,
-        "digest": "sha256:0384e0689eaa74a0ae4c02b93d3fab5729f1fafb4065471fc19b8f0266a0b597",
-        "browser_download_url": "https://github.com/gabrielpedrocantor123-art/DG-Gestao-Updates/releases/download/windows-1.15.59/DG-Gestao-Windows-1.15.59.exe"
+        "name": "DG-Gestao-Windows-1.15.61.exe",
+        "size": 67106924,
+        "digest": "sha256:9921df5f130f0999338237e54936eac9a4472d49bfe3f17fab74cca384ac574e",
+        "browser_download_url": "https://github.com/gabrielpedrocantor123-art/DG-Gestao-Updates/releases/download/windows-1.15.61/DG-Gestao-Windows-1.15.61.exe"
       }
     ]
   }
