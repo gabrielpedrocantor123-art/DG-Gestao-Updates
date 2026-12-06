@@ -1,15 +1,15 @@
 [
   {
-    "tag_name": "windows-1.15.62",
+    "tag_name": "windows-1.15.63",
     "draft": false,
     "prerelease": false,
-    "body": "- Novos recibos avulsos usam a sequência curta do servidor, compartilhada com o Android, como 2026-000001.\r\n- Repetir a mesma tentativa conserva o UUID e o número já reservado.\r\n- O PDF baixado pelo histórico sugere o nome da pessoa e a data, sem o código interno no nome do arquivo.\r\n- Mantém a janela do Windows para escolher a pasta de destino.\r\n- Recibos antigos são baixados sem alteração do PDF ou do número original.\r\n- E-mail continua opcional; ajustes de estabilidade e temas preservados.\r\n\r\nCompatível com Android 4.24.41 e backend 1.8.10, já implantado.\r\nInstalador gerado pelo GitHub Actions e verificado por SHA-256. Sem assinatura Authenticode de editor.",
+    "body": "- Círculos de clientes e orçamentos maiores, com iniciais brancas em negrito.\r\n- Fundo azul sólido e borda definida, seguindo a legibilidade do Android.\r\n- Visual consistente nos seis temas do Windows.\r\n- Mantém as correções anteriores de estabilidade, recibos avulsos e numeração curta.\r\n\r\nCompatível com Android 4.24.41 e backend 1.8.10. Instalador gerado pelo GitHub Actions e verificado por SHA-256. Sem assinatura Authenticode de editor.",
     "assets": [
       {
-        "name": "DG-Gestao-Windows-1.15.62.exe",
-        "size": 67109375,
-        "digest": "sha256:98c4e6e8401404a314a812ca1ac9e929bbb5e1a15bfda3b78e0515fec8f58101",
-        "browser_download_url": "https://github.com/gabrielpedrocantor123-art/DG-Gestao-Updates/releases/download/windows-1.15.62/DG-Gestao-Windows-1.15.62.exe"
+        "name": "DG-Gestao-Windows-1.15.63.exe",
+        "size": 67107766,
+        "digest": "sha256:a82216400d476d7f53bb7dceff8c220511b44d83cfb47050b12ef54aa378dd51",
+        "browser_download_url": "https://github.com/gabrielpedrocantor123-art/DG-Gestao-Updates/releases/download/windows-1.15.63/DG-Gestao-Windows-1.15.63.exe"
       }
     ]
   }
