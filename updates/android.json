@@ -1,15 +1,15 @@
 [
   {
-    "tag_name": "android-4.24.41",
+    "tag_name": "android-4.24.42",
     "draft": false,
     "prerelease": false,
-    "body": "- Salvar no celular grava o recibo avulso diretamente em Downloads/DG Gestao, sem abrir seletor de pasta.\r\n- PDF continua com nome da pessoa e data.\r\n- Novos recibos avulsos usam uma sequência curta por empresa e ano, como 2026-000001, reservada no servidor e compartilhada entre aparelhos.\r\n- Repetir a tentativa mantém o mesmo número reservado. Números reservados não são reutilizados; cancelamentos podem deixar lacunas.\r\n- Recibos já emitidos mantêm seus números e PDFs originais.\r\n- E-mail continua opcional e a entrada no Caixa mantém proteção contra duplicação.\r\n\r\nAPK gerado pelo GitHub Actions e assinado com o mesmo certificado anterior. versionCode 610.\r\nBackend 1.8.10 já implantado e confirmado online. Windows compatível: 1.15.61.\r\nSHA-256: 58a52a81c9e0fa1b99f6218375f9c82fb6569e324729e45fea8e19b33cf5fc65",
+    "body": "- Cadastro formata automaticamente CPF e telefone, incluindo colagem de número com +55.\r\n- Financeiro: Enviar cobrança por e-mail para cobranças em aberto, sem precisar gerar link InfinitePay.\r\n- Opção de enviar recibo em PDF depois de registrar Pix, dinheiro ou pagamento de cobrança, inclusive parcial.\r\n- Enviar recibo por e-mail também fica disponível nas ações do pagamento recebido.\r\n- E-mail permanece opcional; erro no envio não duplica nem desfaz o pagamento.\r\n\r\nBackend 1.8.11 já implantado. Compatível com Windows 1.15.64. APK gerado pelo GitHub Actions e assinado com o certificado original. versionCode 611.",
     "assets": [
       {
-        "name": "DG-Gestao-Android-4.24.41.apk",
+        "name": "DG-Gestao-Android-4.24.42.apk",
         "size": 18562831,
-        "digest": "sha256:58a52a81c9e0fa1b99f6218375f9c82fb6569e324729e45fea8e19b33cf5fc65",
-        "browser_download_url": "https://github.com/gabrielpedrocantor123-art/DG-Gestao-Updates/releases/download/android-4.24.41/DG-Gestao-Android-4.24.41.apk"
+        "digest": "sha256:ab166fceb7a9880095814d3a3750a784d9dc96278bff6177f84e8a1130145466",
+        "browser_download_url": "https://github.com/gabrielpedrocantor123-art/DG-Gestao-Updates/releases/download/android-4.24.42/DG-Gestao-Android-4.24.42.apk"
       }
     ]
   }
