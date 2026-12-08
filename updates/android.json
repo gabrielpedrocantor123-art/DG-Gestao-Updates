@@ -1,15 +1,15 @@
 [
   {
-    "tag_name": "android-4.24.43",
+    "tag_name": "android-4.24.44",
     "draft": false,
     "prerelease": false,
-    "body": "- Formulário de novo cliente e edição com rolagem até a última opção.\r\n- Botões Salvar e Cancelar separados da área rolável.\r\n- Janela ajustada quando o teclado abre.\r\n- Títulos curtos nas datas, com indicação do formato AAAA-MM-DD.\r\n- Validação mantém o formulário aberto para corrigir os dados.\r\n\r\nMantém as máscaras de CPF/telefone e o envio de cobranças e recibos por e-mail da versão anterior. Compatível com Windows 1.15.64 e backend 1.8.11.\r\n\r\nAPK gerado pelo GitHub Actions e assinado com o certificado original. versionCode 612. Testes de layout nos temas claro/escuro e alturas 640/380 concluídos.\r\nSHA-256: 8bca209a56432a7c41931e5ce79d688c1b50f10e588d670dcaa4de1c5c2874b8",
+    "body": "Agora você pode perdoar o saldo integral de uma dívida no Financeiro, informando o motivo e confirmando o valor.\r\n\r\n- Histórico preservado com motivo, valor, data e responsável.\r\n- Perdão separado de pagamentos recebidos: não gera receita, caixa ou recibo de pagamento.\r\n- Pagamentos parciais já recebidos são mantidos.\r\n- A competência perdoada não é recriada automaticamente.\r\n- Bloqueio para cobranças com checkout InfinitePay existente, evitando pagamento externo após o perdão.\r\n\r\nRequer backend 1.8.13, já publicado. Android versionCode 613. APK gerado pelo GitHub Actions, assinado com o mesmo certificado da versão anterior e verificado. Testes do backend e do aplicativo aprovados.\r\n\r\nSHA-256: 032b856385eb242ecefda32f5de1a2a0dce97116899875b319346366c793c3b1",
     "assets": [
       {
-        "name": "DG-Gestao-Android-4.24.43.apk",
-        "size": 18566927,
-        "digest": "sha256:8bca209a56432a7c41931e5ce79d688c1b50f10e588d670dcaa4de1c5c2874b8",
-        "browser_download_url": "https://github.com/gabrielpedrocantor123-art/DG-Gestao-Updates/releases/download/android-4.24.43/DG-Gestao-Android-4.24.43.apk"
+        "name": "DG-Gestao-Android-4.24.44.apk",
+        "size": 18566939,
+        "digest": "sha256:032b856385eb242ecefda32f5de1a2a0dce97116899875b319346366c793c3b1",
+        "browser_download_url": "https://github.com/gabrielpedrocantor123-art/DG-Gestao-Updates/releases/download/android-4.24.44/DG-Gestao-Android-4.24.44.apk"
       }
     ]
   }
