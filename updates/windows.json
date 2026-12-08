@@ -1,15 +1,15 @@
 [
   {
-    "tag_name": "windows-1.15.65",
+    "tag_name": "windows-1.15.66",
     "draft": false,
     "prerelease": false,
-    "body": "Perdoe o saldo integral de uma dívida pelo Financeiro, com motivo e confirmação do valor.\r\n\r\n- Histórico preservado com motivo, valor, data e responsável.\r\n- Perdão separado de pagamentos recebidos, sem receita, caixa ou recibo de pagamento.\r\n- Pagamentos parciais recebidos são mantidos.\r\n- Competências perdoadas não são recriadas automaticamente.\r\n- Bloqueio para cobranças com checkout InfinitePay existente.\r\n\r\nBackend 1.8.13 já publicado. Compatível com Android 4.24.44. Testes do backend e do Windows aprovados no GitHub Actions. Instalador conferido por SHA-256; sem assinatura Authenticode de editor.\r\n\r\nSHA-256: 1b77530d50affbd3c01c2740212a8d39e58d2e305734105cd3743c027ed10747",
+    "body": "Corrige o perdão de cobranças canceladas no DG Gestão.\r\n\r\n- Financeiro → Cobranças canceladas → selecionar → Perdoar dívida.\r\n- Preserva o mesmo lançamento, o motivo e o histórico, sem registrar dinheiro recebido.\r\n- Consulta o saldo no servidor antes da confirmação.\r\n- Checkout InfinitePay exige declaração de que o link foi desativado na InfinitePay. Cancelar no DG não desativa o checkout; o sistema não verifica automaticamente o cancelamento externo.\r\n- Pagamentos recebidos e devoluções não podem ser convertidos em perdão.\r\n\r\nBackend 1.8.14 já publicado. Compatível com Android 4.24.45. Testes do servidor e Windows aprovados pelo GitHub Actions. Instalador verificado por SHA-256, sem assinatura Authenticode de editor.\r\n\r\nSHA-256: ac2bff10440b86c5cdc74bf2dbd858c8122b5177cd0e78efa5c2430cbb567187",
     "assets": [
       {
-        "name": "DG-Gestao-Windows-1.15.65.exe",
-        "size": 67118073,
-        "digest": "sha256:1b77530d50affbd3c01c2740212a8d39e58d2e305734105cd3743c027ed10747",
-        "browser_download_url": "https://github.com/gabrielpedrocantor123-art/DG-Gestao-Updates/releases/download/windows-1.15.65/DG-Gestao-Windows-1.15.65.exe"
+        "name": "DG-Gestao-Windows-1.15.66.exe",
+        "size": 67114361,
+        "digest": "sha256:ac2bff10440b86c5cdc74bf2dbd858c8122b5177cd0e78efa5c2430cbb567187",
+        "browser_download_url": "https://github.com/gabrielpedrocantor123-art/DG-Gestao-Updates/releases/download/windows-1.15.66/DG-Gestao-Windows-1.15.66.exe"
       }
     ]
   }
