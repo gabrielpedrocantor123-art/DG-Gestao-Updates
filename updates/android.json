@@ -1,15 +1,15 @@
 [
   {
-    "tag_name": "android-4.24.45",
+    "tag_name": "android-4.24.46",
     "draft": false,
     "prerelease": false,
-    "body": "Corrige o perdão de cobranças que já foram canceladas no DG Gestão.\r\n\r\n- Novo acesso: Financeiro → Cobranças canceladas → selecionar → Perdoar dívida.\r\n- Mantém o mesmo lançamento e o histórico, sem criar receita ou recebimento.\r\n- Consulta o saldo no servidor antes da confirmação.\r\n- Erros aparecem em janela completa, sem aviso cortado.\r\n- Se houve checkout InfinitePay, exige declaração de que o link foi desativado lá. Cancelar no DG não cancela o checkout. O DG não verifica essa desativação automaticamente.\r\n- Bloqueia o perdão de pagamentos recebidos e devoluções.\r\n\r\nBackend 1.8.14 já publicado. versionCode 614. Testes do servidor e Android aprovados. APK assinado com o mesmo certificado da versão anterior e verificado.\r\n\r\nSHA-256: 208ac1dfc4a1f3a3466023db83ed5147f23ea3e720253bb86007e02bb8b6e428",
+    "body": "Atualização do Assistente DG\r\n\r\n- Permissão simples: Permitir ou Agora não, salva por conta e aparelho.\r\n- Contexto financeiro, histórico e voz ficam opcionais nas configurações.\r\n- Conversa com visual renovado e envio mais direto.\r\n- Backend 1.8.15 distingue falhas de chave, quota, modelo e indisponibilidade do Gemini, com uma tentativa adicional para falhas transitórias.\r\n\r\nAPK verificado com a mesma assinatura da versão 4.24.45. Testes Android e backend aprovados. A geração real autenticada no Gemini ainda precisa de validação no aplicativo.",
     "assets": [
       {
-        "name": "DG-Gestao-Android-4.24.45.apk",
+        "name": "DG-Gestao-Android-4.24.46.apk",
         "size": 18571035,
-        "digest": "sha256:208ac1dfc4a1f3a3466023db83ed5147f23ea3e720253bb86007e02bb8b6e428",
-        "browser_download_url": "https://github.com/gabrielpedrocantor123-art/DG-Gestao-Updates/releases/download/android-4.24.45/DG-Gestao-Android-4.24.45.apk"
+        "digest": "sha256:90d861d4fa3653aa3851b3ed665a2d88a2ed58a863982821468e656cbe014142",
+        "browser_download_url": "https://github.com/gabrielpedrocantor123-art/DG-Gestao-Updates/releases/download/android-4.24.46/DG-Gestao-Android-4.24.46.apk"
       }
     ]
   }
