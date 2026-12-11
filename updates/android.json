@@ -1,15 +1,15 @@
 [
   {
-    "tag_name": "android-4.24.46",
+    "tag_name": "android-4.24.47",
     "draft": false,
     "prerelease": false,
-    "body": "Atualização do Assistente DG\r\n\r\n- Permissão simples: Permitir ou Agora não, salva por conta e aparelho.\r\n- Contexto financeiro, histórico e voz ficam opcionais nas configurações.\r\n- Conversa com visual renovado e envio mais direto.\r\n- Backend 1.8.15 distingue falhas de chave, quota, modelo e indisponibilidade do Gemini, com uma tentativa adicional para falhas transitórias.\r\n\r\nAPK verificado com a mesma assinatura da versão 4.24.45. Testes Android e backend aprovados. A geração real autenticada no Gemini ainda precisa de validação no aplicativo.",
+    "body": "Financeiro mais compacto: resumo no topo, Nova cobrança, Registrar pagamento e Outras opções. Fluxo de caixa, Caixa compartilhado, dívidas perdoadas, cobranças canceladas e demonstrativos continuam no menu.\r\n\r\nProjetos: toque no projeto e escolha Excluir projeto. A confirmação avisa que as tarefas vinculadas também serão excluídas. A operação exige sessão e permissão de Produção, fica isolada por empresa e possui auditoria no servidor. Clientes, contratos e cobranças são preservados.\r\n\r\nBackend 1.8.17 publicado. Testes e compilação Android aprovados. APK verificado com a mesma assinatura da versão anterior.",
     "assets": [
       {
-        "name": "DG-Gestao-Android-4.24.46.apk",
+        "name": "DG-Gestao-Android-4.24.47.apk",
         "size": 18571035,
-        "digest": "sha256:90d861d4fa3653aa3851b3ed665a2d88a2ed58a863982821468e656cbe014142",
-        "browser_download_url": "https://github.com/gabrielpedrocantor123-art/DG-Gestao-Updates/releases/download/android-4.24.46/DG-Gestao-Android-4.24.46.apk"
+        "digest": "sha256:468dc70ef2b3e0561166bade66b172055e24df89c1e4be7b9eaa7d18bf1d05bd",
+        "browser_download_url": "https://github.com/gabrielpedrocantor123-art/DG-Gestao-Updates/releases/download/android-4.24.47/DG-Gestao-Android-4.24.47.apk"
       }
     ]
   }
