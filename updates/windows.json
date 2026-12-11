@@ -1,15 +1,15 @@
 [
   {
-    "tag_name": "windows-1.15.67",
+    "tag_name": "windows-1.15.68",
     "draft": false,
     "prerelease": false,
-    "body": "Assistente DG com autorização simples e preferências persistentes.\r\n\r\n- Permitir ou Agora não: autorização salva nesta conta neste computador.\r\n- Dados da empresa, histórico e voz ficam opcionais em Configurações do Assistente.\r\n- Revogação disponível nas configurações; permissões não passam para outra conta.\r\n- Cabeçalho mais claro e preservação do texto após falha no envio.\r\n- Backend 1.8.15: identifica erros de chave, modelo, cota e solicitação; repete uma vez apenas em erros temporários HTTP 500/502/503/504, sem trocar para provedor pago.\r\n\r\nTestes Windows e backend aprovados no GitHub Actions. O acesso real ao Gemini depende da chave, modelo e disponibilidade do projeto Google; não foi validado com uma conversa autenticada real.\r\n\r\nInstalador verificado por SHA-256, sem assinatura Authenticode de editor.\r\nSHA-256: f2f791a2a7b5098c38fce0a2db0c8d72548236945647dfeab6aaf36d96657e87",
+    "body": "Projetos: botão Excluir projeto com confirmação do nome e aviso sobre a exclusão das tarefas vinculadas. A API exige sessão e permissão de Produção, isola a empresa e registra auditoria. Clientes, contratos e cobranças são preservados. Falhas não são apresentadas como sucesso.\r\n\r\nBackend 1.8.17 publicado. Testes e compilação Windows aprovados no GitHub Actions. Instalador verificado por SHA-256, sem assinatura Authenticode de editor.",
     "assets": [
       {
-        "name": "DG-Gestao-Windows-1.15.67.exe",
-        "size": 67115337,
-        "digest": "sha256:f2f791a2a7b5098c38fce0a2db0c8d72548236945647dfeab6aaf36d96657e87",
-        "browser_download_url": "https://github.com/gabrielpedrocantor123-art/DG-Gestao-Updates/releases/download/windows-1.15.67/DG-Gestao-Windows-1.15.67.exe"
+        "name": "DG-Gestao-Windows-1.15.68.exe",
+        "size": 67119212,
+        "digest": "sha256:dd5f5d859846b445839724472b794c705b0adec81f577b268721cea043c8c94d",
+        "browser_download_url": "https://github.com/gabrielpedrocantor123-art/DG-Gestao-Updates/releases/download/windows-1.15.68/DG-Gestao-Windows-1.15.68.exe"
       }
     ]
   }
